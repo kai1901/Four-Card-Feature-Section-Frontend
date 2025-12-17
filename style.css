@@ -1,0 +1,148 @@
+body {
+    box-sizing: border-box;
+    background-color: whitesmoke;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.header #header-top {
+    color: #697077;
+    margin-bottom: 0px;
+    font-weight: 200;
+}
+
+.header #header-mid {
+    margin-top:  0px;
+    color: #4c4e61;
+    font-weight: bold;
+}
+
+.header #header-bottom {
+    color: #697077;
+    font-size: 1.2rem;
+}
+
+.card-item {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+}
+
+.card {
+    width: 350px;
+    height: 200px;
+    background-color: white;
+    border-radius: 5px;
+
+    margin-bottom: 40px;
+    padding: 40px;
+    box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.2);
+    
+}
+
+.card-item .card .card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-item .card .card-content {
+    color: #697077;
+    font-size: 1.2rem;
+}
+
+#card-1 {
+    border-top: 5px solid #45d3d3;
+    position: relative;
+    color: #4c4e61;
+}
+
+#card-1 #icon {
+    position: absolute;
+    top: 60%;
+    right: 10%;
+}
+
+#card-2 {
+    border-top: 5px solid #ea5353;
+    position: relative;
+    color: #4c4e61;
+}
+
+#card-2 #icon {
+    position: absolute;
+    top: 60%;
+    right: 10%;
+}
+
+#card-3 {
+    border-top: 5px solid #fcaf4a;
+    position: relative;
+    color: #4c4e61;
+}
+
+#card-3 #icon {
+    position: absolute;
+    top: 60%;
+    right: 10%;
+}
+
+#card-4 {
+    border-top: 5px solid #549ef2;
+    position: relative;
+    color: #4c4e61;
+}
+
+#card-4 #icon {
+    position: absolute;
+    top: 60%;
+    right: 10%;
+}
+
+/* Responsive design */
+@media (min-width: 576px) {
+    .header {
+        display: flex;
+        text-align: center;
+    }
+    .card-item {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+    }
+
+    .card {
+        margin: 20px;
+    }
+
+    #card-1 {
+        flex-basis: 33%;
+    }
+
+    #card-23 {
+        flex-basis: 33%;
+    }
+
+    #card-4 {
+        flex-basis: 33%;
+    }
+
+    .header #header-bottom {
+        margin-left: 350px;
+        margin-right: 350px;
+    }
+
+    #card-23 #card-3 {
+        margin-top: 30px;
+    }
+}
